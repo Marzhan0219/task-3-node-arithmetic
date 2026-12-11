@@ -4,6 +4,8 @@
 
 Исходный репозиторий: [node-bek](https://github.com/ruslan20200/node-bek).
 
+Исходное задание: [Muhadev-dev/task-3-node-arithmetic](https://github.com/Muhadev-dev/task-3-node-arithmetic).
+
 **Технологии:** Node.js, JavaScript.
 
 ```sh
